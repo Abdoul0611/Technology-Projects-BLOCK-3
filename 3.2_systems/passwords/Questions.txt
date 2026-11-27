@@ -1,0 +1,11 @@
+Excercise 1 answers
+
+1. The last password seem to be thbe strongest due to conatining a number spcial characters and the lenght is adequate.
+2. The longer the password, the harder for an unauthorised user to crack.
+3. Adding a single symbol doesn't make automatically a password secure. However, it does help if the password has other characters. 
+
+Excercise 3 answers
+
+1.The most commonly passwords are passoword, qwerty, and abc123
+2. Attackers use dictionaries first because most people uses weak and common passwords, so a dictionary of likely passwords can crack many accounts quickly.
+3. A dictionarity attack is method where attackers tries of likely passwords.

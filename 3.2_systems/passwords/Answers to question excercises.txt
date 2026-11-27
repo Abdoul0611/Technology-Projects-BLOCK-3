@@ -1,0 +1,8 @@
+Excercise 1 answers
+
+1. The last password seem to be thbe strongest due to conatining a number spcial characters and the lenght is adequate.
+2. The longer the password, the harder for an unauthorised user to crack.
+3. Adding a single symbol doesn't make automatically a password secure. However, it does help if the password has other characters. 
+
+Excersise 2 answers
+1. 
